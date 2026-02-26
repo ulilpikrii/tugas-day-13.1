@@ -1,0 +1,272 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#59f20d",
+            "neon-cyan": "#00f3ff",
+            "neon-magenta": "#ff00ff",
+            "background-light": "#f6f8f5",
+            "background-dark": "#0a0f07",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-image: 
+        linear-gradient(rgba(89, 242, 13, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(89, 242, 13, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+      background-color: #0a0f07;
+    }
+    .retro-border {
+      box-shadow: 4px 4px 0px #59f20d;
+      border: 2px solid #59f20d;
+    }
+    .retro-border-cyan {
+      box-shadow: 4px 4px 0px #00f3ff;
+      border: 2px solid #00f3ff;
+    }
+    .retro-border-magenta {
+      box-shadow: 4px 4px 0px #ff00ff;
+      border: 2px solid #ff00ff;
+    }
+    .btn-3d {
+      box-shadow: 0 6px 0 #3d9b0a;
+      transition: all 0.1s;
+    }
+    .btn-3d:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #3d9b0a;
+    }
+    .scanline {
+      width: 100%;
+      height: 2px;
+      background: rgba(89, 242, 13, 0.1);
+      position: fixed;
+      top: 0;
+      z-index: 50;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="font-display text-slate-100 selection:bg-primary selection:text-background-dark overflow-x-hidden">
+<div class="scanline"></div>
+<div class="relative flex min-h-screen flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Retro Computer Terminal Navbar -->
+<header class="sticky top-0 z-40 bg-background-dark/90 backdrop-blur-md border-b-4 border-primary px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 bg-primary flex items-center justify-center text-background-dark">
+<span class="material-symbols-outlined font-bold">terminal</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-primary text-xl font-black leading-none tracking-tighter uppercase">Gemilang Katun</h1>
+<span class="text-[10px] text-primary/70 font-mono tracking-widest">SYS.LEVEL_01 // BATU_MALANG</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary hover:bg-primary hover:text-background-dark px-2 py-1 text-sm font-bold transition-colors uppercase tracking-widest" href="#">[ Quest Log ]</a>
+<a class="text-primary hover:bg-primary hover:text-background-dark px-2 py-1 text-sm font-bold transition-colors uppercase tracking-widest" href="#">[ Inventory ]</a>
+<a class="text-primary hover:bg-primary hover:text-background-dark px-2 py-1 text-sm font-bold transition-colors uppercase tracking-widest" href="#">[ High Scores ]</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-neon-cyan text-background-dark px-4 py-2 text-xs font-black uppercase btn-3d" style="box-shadow: 0 4px 0 #00a8b1;">
+            Login
+          </button>
+<div class="size-10 retro-border-cyan bg-slate-800 flex items-center justify-center overflow-hidden">
+<img alt="Pixel art character avatar" class="w-full h-full object-cover" data-alt="8-bit style adventurer avatar icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLUnj2CcW5TnOYuuhU60mlFEMWqtMTIkEfD8vJ6XA0IOzB5Re1sc0nFB8oG1D532NUFz3x4nGgyA3Ge_1rE-HEU3CLlVGDKNXJlYJo9D1Wa9vQjPWkANUtRwBBx0Ug12B-5kvbM6AiI-usLfuDEgUQiLg14uRA22b2tu9f3OT6FNd_xVSB0gD8syTGqJ2m3W0Y16uF1yQ5o9G6tWuke4yink9NLBEd2gnhmk_QhpHD7Rn8Nkb3JP-94ufEpKhqxDKoLYbZMt9uzY36"/>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-7xl mx-auto w-full px-4 py-8">
+<!-- Hero Section -->
+<section class="relative mb-16">
+<div class="retro-border bg-background-dark p-2">
+<div class="relative min-h-[500px] flex flex-col items-center justify-center text-center p-8 bg-cover bg-center overflow-hidden" data-alt="Cinematic mountain landscape in Batu Malang" style="background-image: linear-gradient(rgba(10, 15, 7, 0.8), rgba(10, 15, 7, 0.8)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBL4VKyCxJZ74w1HkAqSuLxi649C-Kx7pe0o-LemH2g6_rhcqZrH6hGhYknJIJlQ2jUvkhtdjUl5GYSJ5PUqbRt-t2JUegjIMi9GxLDIpDhkmTcqsa1eU1KcQImy4cXeNXnljr3j1W4r3KC4aqcKBaWz7nagaN8XpYtDnH2Fc9w-yOYAI6gzhOES2o8JwSBpPH_YQ7g9kegyAYPSgWgyfP2hVuvjgQiuGwwfVdPTrAR1C_8ty8RkkzgA0B5Oo6xoQF5156vGtc43lCZ');">
+<div class="absolute top-4 left-4 border border-primary/30 p-2 text-[10px] font-mono text-primary/50 text-left">
+                LOC: BATU, IDN<br/>
+                ALT: 1200M<br/>
+                TEMP: 22°C
+              </div>
+<div class="z-10 flex flex-col gap-6 max-w-2xl">
+<div class="space-y-2">
+<span class="text-neon-magenta text-sm font-black tracking-[0.2em] uppercase bg-neon-magenta/10 px-3 py-1 inline-block mb-2 border border-neon-magenta">New Game Available</span>
+<h1 class="text-white text-5xl md:text-7xl font-black leading-none tracking-tighter uppercase italic drop-shadow-[4px_4px_0px_#59f20d]">
+                    Choose Your<br/><span class="text-primary">Outdoor Quest</span>
+</h1>
+</div>
+<p class="text-slate-300 text-lg md:text-xl font-medium max-w-lg mx-auto leading-relaxed border-l-4 border-primary pl-4">
+                  Welcome to Level 1: Batu Adventure. Group synergy +50, Nature EXP x2. Ready to deploy?
+                </p>
+<div class="flex flex-wrap justify-center gap-6 mt-4">
+<button class="bg-primary text-background-dark px-8 py-4 text-xl font-black uppercase btn-3d animate-pulse">
+                    Start Game
+                  </button>
+<button class="border-2 border-neon-cyan text-neon-cyan px-8 py-4 text-xl font-black uppercase hover:bg-neon-cyan/10 transition-colors">
+                    View Tutorial
+                  </button>
+</div>
+</div>
+<div class="absolute bottom-4 right-4 text-neon-cyan flex items-center gap-2">
+<span class="material-symbols-outlined animate-bounce">expand_more</span>
+<span class="text-xs font-black uppercase tracking-widest">Scroll to Select</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Select / Inventory Section -->
+<section class="mb-16">
+<div class="flex items-center justify-between mb-8 border-b-2 border-primary/20 pb-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">inventory_2</span>
+<h2 class="text-3xl font-black uppercase tracking-tighter text-white italic">Mission Select <span class="text-primary">/ Services</span></h2>
+</div>
+<div class="hidden md:block text-xs font-mono text-primary/60">
+              SLOTS_AVAILABLE: 03/12
+            </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative">
+<div class="retro-border-cyan bg-background-dark p-2 transition-transform group-hover:-translate-y-2">
+<div class="aspect-[4/5] bg-slate-900 overflow-hidden relative">
+<img alt="Team building activity" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Group of people doing forest outdoor training" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd--JY8ibwA6CB5Xx3lOp1qMAM8QRY0t23R1Gopvia3mu54E8I3VGSlnW-rgK0CsNMsXdIlZLLPvxplZ1R2KwQlMgIeripbQD7DOcZ1VxhOmQnOzKDXfKsAIdnsR0T0E_hU9UgNvacjmzas1DtmnvkMnvxpbnkAs0eHvcSFkEku5PnHCM9OlofR3HFnqL5C54cUf94_o6lxEZe2zFDclnsleBsWPfSh2Ob-Ab3QQFcejx9lqeIiLWh3opVhw4KRL7up7o_l83psNYK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 bg-neon-cyan text-background-dark px-2 py-1 text-[10px] font-black uppercase">
+                    Exp: +500
+                  </div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-white text-2xl font-black uppercase mb-1">Team Building</h3>
+<p class="text-neon-cyan text-xs font-bold uppercase tracking-widest">Social / Strategy</p>
+</div>
+</div>
+<div class="p-4 bg-background-dark border-t border-neon-cyan/30 mt-2">
+<p class="text-slate-400 text-sm mb-4">Forge unbreakable bonds through calculated tactical outdoor challenges.</p>
+<button class="w-full bg-neon-cyan/20 border border-neon-cyan text-neon-cyan py-2 text-xs font-bold uppercase hover:bg-neon-cyan hover:text-background-dark transition-colors">
+                    Add to Party
+                  </button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative">
+<div class="retro-border-magenta bg-background-dark p-2 transition-transform group-hover:-translate-y-2">
+<div class="aspect-[4/5] bg-slate-900 overflow-hidden relative">
+<img alt="Rafting adventure" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="People rafting in white water rapids" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAtf_6sLoXOZlOT3sYQcxjE0DoRRTxxSzzE8mcXjjLGVEDVoT4-4Zih_fKNhD9fy8K5hZFozqwIcclLMq3yZXMcNyD12is1VsZbelJGEmiIAhDNVsEQkzj464G1gl58K9or7ALR1R4BNAi87xPbS9qFyjQ6fcbkcHUmf1gPogGxi5VX_p5J7IFmPAh3DzSdT0qgeVCiYwJ1rY-fdtwJPOeP4XEUEa145R-Acj2H6e8CXfhDkNKaRB8wWQu1zXbO6UM6_WN_-bEtJ5T"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 bg-neon-magenta text-white px-2 py-1 text-[10px] font-black uppercase">
+                    Danger: High
+                  </div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-white text-2xl font-black uppercase mb-1">Rafting Quest</h3>
+<p class="text-neon-magenta text-xs font-bold uppercase tracking-widest">Action / Reflex</p>
+</div>
+</div>
+<div class="p-4 bg-background-dark border-t border-neon-magenta/30 mt-2">
+<p class="text-slate-400 text-sm mb-4">Navigate the treacherous rapids of Brantas River. High adrenaline guaranteed.</p>
+<button class="w-full bg-neon-magenta/20 border border-neon-magenta text-neon-magenta py-2 text-xs font-bold uppercase hover:bg-neon-magenta hover:text-white transition-colors">
+                    Add to Party
+                  </button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative">
+<div class="retro-border bg-background-dark p-2 transition-transform group-hover:-translate-y-2">
+<div class="aspect-[4/5] bg-slate-900 overflow-hidden relative">
+<img alt="Jungle survival camp" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Survival gear and campfire in the woods" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcJFYHAKeg3Ei8Q8teyB3qkXptiwGxt5crq0atERSmGPq188U7cUlBRT4TCRSGzJ5qYcXN66uUfxwD2LYSkWzwH8zRJkHb6XBOF6HTf4seaN7p6DiQptmTw3xf0xah-uEPHjnjGCxgV_uuUrp310mipvBiI8rAM-9Qngf_UOtrAbcKf2rH_gnq3mz7Or8M-n9nfD2X7vqPkWEmUOhonOQlwbKTPMrOC4T8ujaaD4K33Pd1vFH3L5GZsTVU40yVX5sdRULRWALvM3gn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4 bg-primary text-background-dark px-2 py-1 text-[10px] font-black uppercase">
+                    Skill: Survival
+                  </div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-white text-2xl font-black uppercase mb-1">Jungle Survival</h3>
+<p class="text-primary text-xs font-bold uppercase tracking-widest">Nature / Endurance</p>
+</div>
+</div>
+<div class="p-4 bg-background-dark border-t border-primary/30 mt-2">
+<p class="text-slate-400 text-sm mb-4">Learn basic survival skills under the canopy of Batu's ancient forests.</p>
+<button class="w-full bg-primary/20 border border-primary text-primary py-2 text-xs font-bold uppercase hover:bg-primary hover:text-background-dark transition-colors">
+                    Add to Party
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+<div class="flex items-center gap-4 bg-primary/10 border-2 border-primary/30 p-6">
+<div class="size-14 flex items-center justify-center bg-primary text-background-dark">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<div>
+<h4 class="text-primary font-black uppercase text-lg">+100 Teamwork</h4>
+<p class="text-slate-400 text-sm">Boost group synergy levels</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-neon-cyan/10 border-2 border-neon-cyan/30 p-6">
+<div class="size-14 flex items-center justify-center bg-neon-cyan text-background-dark">
+<span class="material-symbols-outlined text-3xl">bolt</span>
+</div>
+<div>
+<h4 class="text-neon-cyan font-black uppercase text-lg">High Adrenaline</h4>
+<p class="text-slate-400 text-sm">Conquer the wildest rapids</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-neon-magenta/10 border-2 border-neon-magenta/30 p-6">
+<div class="size-14 flex items-center justify-center bg-neon-magenta text-white">
+<span class="material-symbols-outlined text-3xl">forest</span>
+</div>
+<div>
+<h4 class="text-neon-magenta font-black uppercase text-lg">Nature EXP</h4>
+<p class="text-slate-400 text-sm">Level up your survival skills</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Computer Shell -->
+<footer class="mt-auto bg-background-dark border-t-4 border-primary p-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<div class="size-3 bg-red-500 rounded-full"></div>
+<div class="size-3 bg-yellow-500 rounded-full"></div>
+<div class="size-3 bg-green-500 rounded-full"></div>
+</div>
+<p class="text-primary font-mono text-sm">© 2024 GEMILANG_KATUN.EXE - ALL RIGHTS RESERVED</p>
+</div>
+<div class="flex gap-4">
+<div class="text-neon-cyan hover:text-white cursor-pointer transition-colors"><span class="material-symbols-outlined">share</span></div>
+<div class="text-neon-magenta hover:text-white cursor-pointer transition-colors"><span class="material-symbols-outlined">help_center</span></div>
+<div class="text-primary hover:text-white cursor-pointer transition-colors"><span class="material-symbols-outlined">settings</span></div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<!-- Floating Action Buttons (FABs) -->
+<div class="fixed bottom-8 right-8 flex flex-col gap-4 z-50">
+<button class="size-14 bg-[#25D366] text-white flex items-center justify-center rounded-none btn-3d" style="box-shadow: 0 6px 0 #128C7E;" title="WhatsApp Support">
+<svg class="size-8" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825/0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</button>
+<button class="size-14 bg-primary text-background-dark flex items-center justify-center rounded-none btn-3d" title="Scroll Up">
+<span class="material-symbols-outlined text-4xl font-black">arrow_upward</span>
+</button>
+</div>
+</body></html>
