@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Halaman Utama -->
+  <url>
+    <loc>https://gemilangkatun.com/</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/hero-outbound.png</image:loc>
+      <image:caption>Gemilang Katun - Vendor Outbound Batu Malang Terpercaya</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Halaman Blog -->
+  <url>
+    <loc>https://gemilangkatun.com/blog.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Artikel 1: Fun Offroad Jeep Willys -->
+  <url>
+    <loc>https://gemilangkatun.com/artikel-1.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/jeep-offroad.png</image:loc>
+      <image:caption>Panduan Lengkap Paket Fun Offroad Jeep Willys Batu Malang</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Artikel 2: Tips Memilih Vendor Outbound -->
+  <url>
+    <loc>https://gemilangkatun.com/artikel-2.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/team-building.png</image:loc>
+      <image:caption>Tips Memilih Vendor Outbound Batu Malang yang Terpercaya</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Artikel 3: Kegiatan Outbound Perusahaan -->
+  <url>
+    <loc>https://gemilangkatun.com/artikel-3.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/outbound-games.png</image:loc>
+      <image:caption>10 Kegiatan Outbound Seru untuk Perusahaan di Batu Malang</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Artikel 4: Rafting Arung Jeram -->
+  <url>
+    <loc>https://gemilangkatun.com/artikel-4.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/rafting-adventure.png</image:loc>
+      <image:caption>Pengalaman Rafting Arung Jeram Terbaik di Batu Malang</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Artikel 5: Lokasi Camping Terbaik -->
+  <url>
+    <loc>https://gemilangkatun.com/artikel-5.html</loc>
+    <lastmod>2026-02-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gemilangkatun.com/images/camping-outbound.png</image:loc>
+      <image:caption>Rekomendasi Lokasi Camping Terbaik di Batu Malang</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

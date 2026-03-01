@@ -1,0 +1,21 @@
+# robots.txt - Gemilang Katun
+# https://gemilangkatun.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gemilangkatun.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
+
+# Disallow admin/system paths
+Disallow: /wp-admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Allow all assets
+Allow: /images/
+Allow: /style.css
+Allow: /*.html$
